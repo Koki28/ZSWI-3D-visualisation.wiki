@@ -1,1 +1,0 @@
-![](C:\Users\tomkratos\Desktop\FAV\2. ročník\Léto 2018\KIV-ZSWI\Samostatná práce\ZSWI---3D-visualisation\Screenshots)
