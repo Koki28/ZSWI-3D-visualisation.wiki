@@ -1,1 +1,0 @@
-Screeny vytvořených částí skladu 1.
