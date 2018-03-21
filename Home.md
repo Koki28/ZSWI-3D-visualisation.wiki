@@ -2,6 +2,10 @@ Welcome to the ZSWI---3D-visualisation wiki!
 
 [Prefabricated models](https://github.com/Koki28/ZSWI---3D-visualisation/wiki/Prefabricated-models)
 
+[Gannt´s diagram](https://github.com/Koki28/ZSWI-3D-visualisation/blob/master/Documents/Gantt.pdf)
+
+
+
 [1. meeting with submitter](https://github.com/Koki28/ZSWI-3D-visualisation/blob/master/Documents/1.%20sch%C5%AFzka%20se%20zadavatelem.pdf)
 
 [2. meeting with submitter](https://github.com/Koki28/ZSWI-3D-visualisation/blob/master/Documents/2.%20sch%C5%AFzka%20se%20zadavatelem.pdf)
