@@ -1,6 +1,6 @@
 Welcome to the ZSWI---3D-visualisation wiki!
 
-
+[2D model of warehouse](https://github.com/Koki28/ZSWI-3D-visualisation/blob/master/Screenshots/29313351_1690480534361935_3931471221463449600_o.jpg)
 
 [Prefabricated models](https://github.com/Koki28/ZSWI---3D-visualisation/wiki/Prefabricated-models)
 
