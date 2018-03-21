@@ -1,8 +1,10 @@
 Welcome to the ZSWI---3D-visualisation wiki!
 
+
+
 [Prefabricated models](https://github.com/Koki28/ZSWI---3D-visualisation/wiki/Prefabricated-models)
 
-
+[Document of specification](https://github.com/Koki28/ZSWI-3D-visualisation/blob/master/Documents/specifikace_pozadavku.pdf)
 
 [Gannt´s diagram](https://github.com/Koki28/ZSWI-3D-visualisation/blob/master/Documents/Gantt.pdf)
 
