@@ -2,6 +2,12 @@ Welcome to the ZSWI---3D-visualisation wiki!
 
 [2D model of warehouse](https://github.com/Koki28/ZSWI-3D-visualisation/blob/master/Screenshots/29313351_1690480534361935_3931471221463449600_o.jpg)
 
+[3D visualistaion of warehouse - Terka](https://github.com/Koki28/ZSWI-3D-visualisation/wiki/Terka_warehouse)
+
+[3D visualisation of warehouse - Pavel](https://github.com/Koki28/ZSWI-3D-visualisation/wiki/Pavel_warehouse)
+
+[3D visualisation of warehouse - Tom](https://github.com/Koki28/ZSWI-3D-visualisation/wiki/Tom_warehouse)
+
 [Prefabricated models](https://github.com/Koki28/ZSWI---3D-visualisation/wiki/Prefabricated-models)
 
 [Document of specification](https://github.com/Koki28/ZSWI-3D-visualisation/blob/master/Documents/specifikace_pozadavku.pdf)
