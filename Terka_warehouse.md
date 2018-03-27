@@ -1,0 +1,1 @@
+![Terka_sklad1](https://github.com/Koki28/ZSWI-3D-visualisation/blob/master/Screenshots/sklad.png)
